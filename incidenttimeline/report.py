@@ -65,6 +65,8 @@ def as_csv(entities, capture_first, capture_last):
             "" if overlap is None else str(overlap),
         )
         rows.append(",".join(_csv_field(field) for field in fields))
+    if not rows:
+        return ""
     return "\n".join(rows) + "\n"
 
 
