@@ -36,6 +36,8 @@ def build_parser():
 
 
 def _load(paths, kind):
+    if not paths:
+        return []
     reports = []
     stdin_used = False
     for path in paths:
