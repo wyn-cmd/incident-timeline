@@ -67,6 +67,8 @@ class Correlated:
             return "correlated"
         if self.network:
             return "network-only"
+        if not self.network and not self.auth:
+            return "none"
         return "auth-only"
 
     @property
